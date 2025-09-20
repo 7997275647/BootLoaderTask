@@ -1,0 +1,680 @@
+14:49:59:173 : RTS low
+14:49:59:174 : DTR Low
+14:49:59:180 : Serial Port COM10 is successfully opened.
+14:49:59:180 : Port configuration: parity = even, baudrate = 115200, data-bit = 8,                     stop-bit = 1.0, flow-control = off
+14:49:59:180 : No Init bits value is : 0 
+14:49:59:180 : Sending init command: 
+14:49:59:180 : #byte 0x7F sent successfully to target
+14:49:59:180 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:180 : #ack Received response from target: 0x79
+14:49:59:190 : Activating device: OK
+14:49:59:190 : Board       : --
+14:49:59:190 : Sending GetID command and its XOR:
+14:49:59:190 : #byte 0x02 sent successfully to target
+14:49:59:190 : #byte 0xFD sent successfully to target
+14:49:59:191 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:191 : #ack Received response from target: 0x79
+14:49:59:191 : Received 4 data bytes from target : 0x01047979
+14:49:59:191 : Chip ID: 0x479 
+14:49:59:191 : Sending Get command and its XOR:
+14:49:59:191 : #byte 0x00 sent successfully to target
+14:49:59:191 : #byte 0xFF sent successfully to target
+14:49:59:192 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:192 : #ack Received response from target: 0x79
+14:49:59:192 : Received 1 data bytes from target : 0x0b
+14:49:59:192 : size of bytes in the response: 11
+14:49:59:193 : Received 13 data bytes from target
+14:49:59:193 : Full received response: 0b31000102112131446373829279
+14:49:59:193 : BootLoader protocol version: 3.1
+14:49:59:193 : #byte 0x11 sent successfully to target
+14:49:59:193 : #byte 0xEE sent successfully to target
+14:49:59:305 : #data sent successfully to target: 0x0800000008
+14:49:59:305 : #byte 0x00 sent successfully to target
+14:49:59:305 : #byte 0xFF sent successfully to target
+14:49:59:305 : Sending GetID command and its XOR:
+14:49:59:305 : #byte 0x02 sent successfully to target
+14:49:59:305 : #byte 0xFD sent successfully to target
+14:49:59:306 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:306 : #ack Received response from target: 0x79
+14:49:59:306 : Received 4 data bytes from target : 0x01047979
+14:49:59:306 : #byte 0x11 sent successfully to target
+14:49:59:306 : #byte 0xEE sent successfully to target
+14:49:59:405 : #data sent successfully to target: 0x0800000008
+14:49:59:407 : #byte 0x00 sent successfully to target
+14:49:59:407 : #byte 0xFF sent successfully to target
+14:49:59:408 : Sending Read command and its XOR:
+14:49:59:408 : #byte 0x11 sent successfully to target
+14:49:59:408 : #byte 0xEE sent successfully to target
+14:49:59:408 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:408 : #ack Received response from target: 0x79
+14:49:59:408 : Sending Read address and its checksum:
+14:49:59:408 : #data sent successfully to target: 0x1fff75e075
+14:49:59:410 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:410 : #ack Received response from target: 0x1f
+14:49:59:410 : Response received from device: NACK
+14:49:59:410 : Error: Address not acknowledged: 0x1FFF75E0
+14:49:59:410 : Sending Read command and its XOR:
+14:49:59:411 : #byte 0x11 sent successfully to target
+14:49:59:411 : #byte 0xEE sent successfully to target
+14:49:59:411 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:411 : #ack Received response from target: 0x79
+14:49:59:411 : Sending Read address and its checksum:
+14:49:59:411 : #data sent successfully to target: 0x1fff75e075
+14:49:59:412 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:412 : #ack Received response from target: 0x1f
+14:49:59:412 : Response received from device: NACK
+14:49:59:412 : Error: Address not acknowledged: 0x1FFF75E0
+14:49:59:412 : Database: Config 3 is active.
+14:49:59:412 : Sending GetID command and its XOR:
+14:49:59:412 : #byte 0x02 sent successfully to target
+14:49:59:412 : #byte 0xFD sent successfully to target
+14:49:59:413 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:49:59:413 : #ack Received response from target: 0x79
+14:49:59:413 : Received 4 data bytes from target : 0x01047979
+14:50:01:704 : Sending GetID command and its XOR:
+14:50:01:704 : #byte 0x02 sent successfully to target
+14:50:01:704 : bytesToWrite before send = 1 
+14:50:01:704 : bFlushRet = 1, bytesToWrite after flush() = 1 
+14:50:01:704 : waitForBytesWritten Error : The wait operation timed out.
+14:50:01:704 : #byte 0xFD sent successfully to target
+14:50:01:704 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:01:705 : #ack Received response from target: 0x79
+14:50:01:705 : Received 4 data bytes from target : 0x01047979
+14:50:01:705 : #byte 0x11 sent successfully to target
+14:50:01:705 : #byte 0xEE sent successfully to target
+14:50:01:705 : #data sent successfully to target: 0x0800000008
+14:50:01:705 : #byte 0x00 sent successfully to target
+14:50:01:705 : #byte 0xFF sent successfully to target
+14:50:01:705 : UPLOADING OPTION BYTES DATA ...
+14:50:01:705 :   Bank          : 0x00
+14:50:01:705 :   Address       : 0x1fff7800
+14:50:01:705 :   Size          : 48 Bytes
+14:50:01:705 : Sending Read command and its XOR:
+14:50:01:705 : #byte 0x11 sent successfully to target
+14:50:01:705 : #byte 0xEE sent successfully to target
+14:50:01:705 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:01:705 : #ack Received response from target: 0x79
+14:50:01:705 : Sending Read address and its checksum:
+14:50:01:705 : #data sent successfully to target: 0x1fff780098
+14:50:01:705 : Wait ends after 1 loop, dataready = 1, delay = 1
+14:50:01:706 : #ack Received response from target: 0x79
+14:50:01:706 : Sending number of bytes to be read - 1 and its checksum:
+14:50:01:706 : #data sent successfully to target: 0x2fd0
+14:50:01:706 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:01:706 : #ack Received response from target: 0x79
+14:50:01:706 : Received 48 data bytes from target
+14:50:01:706 : Sending GetID command and its XOR:
+14:50:01:706 : #byte 0x02 sent successfully to target
+14:50:01:706 : bytesToWrite before send = 1 
+14:50:01:706 : bFlushRet = 1, bytesToWrite after flush() = 1 
+14:50:01:706 : waitForBytesWritten Error : The wait operation timed out.
+14:50:01:707 : #byte 0xFD sent successfully to target
+14:50:01:707 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:01:707 : #ack Received response from target: 0x79
+14:50:01:707 : Received 4 data bytes from target : 0x01047979
+14:50:01:707 : Sending GetID command and its XOR:
+14:50:01:707 : #byte 0x02 sent successfully to target
+14:50:01:707 : #byte 0xFD sent successfully to target
+14:50:01:707 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:01:707 : #ack Received response from target: 0x79
+14:50:01:707 : Received 4 data bytes from target : 0x01047979
+14:50:01:707 : UPLOADING ...
+14:50:01:707 :   Size          : 1024 Bytes
+14:50:01:708 :   Address       : 0x8000000
+14:50:01:708 : Read progress:
+14:50:01:708 : Sending Read command and its XOR:
+14:50:01:708 : #byte 0x11 sent successfully to target
+14:50:01:708 : bytesToWrite before send = 1 
+14:50:01:708 : bFlushRet = 1, bytesToWrite after flush() = 1 
+14:50:02:685 : waitForBytesWritten Error : The wait operation timed out.
+14:50:02:700 : #byte 0xEE sent successfully to target
+14:50:02:700 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:700 : #ack Received response from target: 0x79
+14:50:02:700 : Sending Read address and its checksum:
+14:50:02:700 : #data sent successfully to target: 0x0800000008
+14:50:02:705 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:706 : #ack Received response from target: 0x79
+14:50:02:706 : Sending number of bytes to be read - 1 and its checksum:
+14:50:02:706 : #data sent successfully to target: 0xff00
+14:50:02:706 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:706 : #ack Received response from target: 0x79
+14:50:02:726 : Received 256 data bytes from target
+14:50:02:727 : Sending Read command and its XOR:
+14:50:02:728 : #byte 0x11 sent successfully to target
+14:50:02:728 : #byte 0xEE sent successfully to target
+14:50:02:729 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:729 : #ack Received response from target: 0x79
+14:50:02:730 : Sending Read address and its checksum:
+14:50:02:730 : #data sent successfully to target: 0x0800010009
+14:50:02:730 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:730 : #ack Received response from target: 0x79
+14:50:02:730 : Sending number of bytes to be read - 1 and its checksum:
+14:50:02:731 : #data sent successfully to target: 0xff00
+14:50:02:731 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:731 : #ack Received response from target: 0x79
+14:50:02:756 : Received 256 data bytes from target
+14:50:02:756 : Sending Read command and its XOR:
+14:50:02:756 : #byte 0x11 sent successfully to target
+14:50:02:756 : #byte 0xEE sent successfully to target
+14:50:02:756 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:756 : #ack Received response from target: 0x79
+14:50:02:756 : Sending Read address and its checksum:
+14:50:02:756 : #data sent successfully to target: 0x080002000a
+14:50:02:758 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:759 : #ack Received response from target: 0x79
+14:50:02:759 : Sending number of bytes to be read - 1 and its checksum:
+14:50:02:761 : #data sent successfully to target: 0xff00
+14:50:02:764 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:764 : #ack Received response from target: 0x79
+14:50:02:790 : Received 256 data bytes from target
+14:50:02:790 : Sending Read command and its XOR:
+14:50:02:790 : #byte 0x11 sent successfully to target
+14:50:02:790 : #byte 0xEE sent successfully to target
+14:50:02:790 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:790 : #ack Received response from target: 0x79
+14:50:02:791 : Sending Read address and its checksum:
+14:50:02:791 : #data sent successfully to target: 0x080003000b
+14:50:02:791 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:791 : #ack Received response from target: 0x79
+14:50:02:791 : Sending number of bytes to be read - 1 and its checksum:
+14:50:02:791 : #data sent successfully to target: 0xff00
+14:50:02:791 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:02:791 : #ack Received response from target: 0x79
+14:50:02:811 : Received 256 data bytes from target
+14:50:02:811 : Data read successfully
+14:50:02:811 : Time elapsed during the read operation is: 00:00:01.125
+14:50:03:825 : Sending GetID command and its XOR:
+14:50:03:825 : #byte 0x02 sent successfully to target
+14:50:03:825 : bytesToWrite before send = 1 
+14:50:03:825 : bFlushRet = 1, bytesToWrite after flush() = 1 
+14:50:03:829 : waitForBytesWritten Error : The wait operation timed out.
+14:50:03:829 : #byte 0xFD sent successfully to target
+14:50:03:829 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:03:829 : #ack Received response from target: 0x79
+14:50:03:829 : Received 4 data bytes from target : 0x01047979
+14:50:03:829 : Sending GetID command and its XOR:
+14:50:03:829 : #byte 0x02 sent successfully to target
+14:50:03:829 : #byte 0xFD sent successfully to target
+14:50:03:829 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:03:829 : #ack Received response from target: 0x79
+14:50:03:829 : Received 4 data bytes from target : 0x01047979
+14:50:04:826 : Sending GetID command and its XOR:
+14:50:04:827 : #byte 0x02 sent successfully to target
+14:50:04:828 : #byte 0xFD sent successfully to target
+14:50:04:830 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:04:830 : #ack Received response from target: 0x79
+14:50:04:830 : Received 4 data bytes from target : 0x01047979
+14:50:04:830 : Sending GetID command and its XOR:
+14:50:04:830 : #byte 0x02 sent successfully to target
+14:50:04:830 : #byte 0xFD sent successfully to target
+14:50:04:832 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:04:832 : #ack Received response from target: 0x79
+14:50:04:832 : Received 4 data bytes from target : 0x01047979
+14:50:05:829 : Sending GetID command and its XOR:
+14:50:05:829 : #byte 0x02 sent successfully to target
+14:50:05:831 : #byte 0xFD sent successfully to target
+14:50:05:833 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:05:833 : #ack Received response from target: 0x79
+14:50:05:833 : Received 4 data bytes from target : 0x01047979
+14:50:05:833 : Sending GetID command and its XOR:
+14:50:05:833 : #byte 0x02 sent successfully to target
+14:50:05:833 : #byte 0xFD sent successfully to target
+14:50:05:833 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:05:833 : #ack Received response from target: 0x79
+14:50:05:834 : Received 4 data bytes from target : 0x01047979
+14:50:06:832 : Sending GetID command and its XOR:
+14:50:06:834 : #byte 0x02 sent successfully to target
+14:50:06:835 : #byte 0xFD sent successfully to target
+14:50:06:835 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:06:835 : #ack Received response from target: 0x79
+14:50:06:835 : Received 4 data bytes from target : 0x01047979
+14:50:06:835 : Sending GetID command and its XOR:
+14:50:06:835 : #byte 0x02 sent successfully to target
+14:50:06:835 : #byte 0xFD sent successfully to target
+14:50:06:836 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:06:836 : #ack Received response from target: 0x79
+14:50:06:837 : Received 4 data bytes from target : 0x01047979
+14:50:07:375 : #byte 0x11 sent successfully to target
+14:50:07:375 : bytesToWrite before send = 1 
+14:50:07:375 : bFlushRet = 1, bytesToWrite after flush() = 1 
+14:50:08:381 : waitForBytesWritten Error : The wait operation timed out.
+14:50:08:388 : #byte 0xEE sent successfully to target
+14:50:08:489 : #data sent successfully to target: 0x0800000008
+14:50:08:491 : #byte 0x00 sent successfully to target
+14:50:08:491 : #byte 0xFF sent successfully to target
+14:50:08:495 : Opening and parsing file: Blink_LED_CRC.bin
+14:50:08:499 : Memory Programming ...
+14:50:08:499 :   File          : Blink_LED_CRC.bin
+14:50:08:499 :   Size          : 6.02 KB 
+14:50:08:499 :   Address       : 0x08008000
+14:50:08:499 : Erasing Segment <0> Address <0x08008000> Size <6168>Bytes
+14:50:08:499 : Erasing memory corresponding to segment 0:
+14:50:08:500 : Erasing internal memory sectors [16 19]
+14:50:08:500 : Swap Bank enabled: sector indexes swapped
+14:50:08:500 : Sending Erase command and its XOR:
+14:50:08:500 : #byte 0x44 sent successfully to target
+14:50:08:500 : #byte 0xBB sent successfully to target
+14:50:08:500 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:500 : #ack Received response from target: 0x79
+14:50:08:500 : Sending sectors codes to be erased and their checksum:
+14:50:08:500 : Data Size to be sent : 11
+14:50:08:500 : #data sent successfully to target
+14:50:08:585 : #byte Received response from target: 0x79
+14:50:08:586 : erase: 0091ms
+14:50:08:589 : Download in Progress:
+14:50:08:590 :   Size          : 6168 Bytes
+14:50:08:590 :   Address       : 0x08008000
+14:50:08:590 : Sending write command and its XOR:
+14:50:08:591 : #byte 0x31 sent successfully to target
+14:50:08:591 : #byte 0xCE sent successfully to target
+14:50:08:591 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:591 : #ack Received response from target: 0x79
+14:50:08:591 : #data sent successfully to target: 0x0800800088
+14:50:08:595 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:595 : #ack Received response from target: 0x79
+14:50:08:595 : Sending number of bytes to be written - 1:
+14:50:08:595 : #byte 0xFF sent successfully to target
+14:50:08:595 : Sending chunk to be written and its checksum:
+14:50:08:595 : #data sent successfully to target
+14:50:08:626 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:08:626 : #ack Received response from target: 0x79
+14:50:08:626 : Sending write command and its XOR:
+14:50:08:626 : #byte 0x31 sent successfully to target
+14:50:08:626 : #byte 0xCE sent successfully to target
+14:50:08:626 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:626 : #ack Received response from target: 0x79
+14:50:08:626 : #data sent successfully to target: 0x0800810089
+14:50:08:627 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:627 : #ack Received response from target: 0x79
+14:50:08:627 : Sending number of bytes to be written - 1:
+14:50:08:627 : #byte 0xFF sent successfully to target
+14:50:08:627 : Sending chunk to be written and its checksum:
+14:50:08:627 : #data sent successfully to target
+14:50:08:657 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:08:658 : #ack Received response from target: 0x79
+14:50:08:658 : Sending write command and its XOR:
+14:50:08:658 : #byte 0x31 sent successfully to target
+14:50:08:658 : #byte 0xCE sent successfully to target
+14:50:08:658 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:658 : #ack Received response from target: 0x79
+14:50:08:658 : #data sent successfully to target: 0x080082008a
+14:50:08:658 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:659 : #ack Received response from target: 0x79
+14:50:08:659 : Sending number of bytes to be written - 1:
+14:50:08:659 : #byte 0xFF sent successfully to target
+14:50:08:659 : Sending chunk to be written and its checksum:
+14:50:08:659 : #data sent successfully to target
+14:50:08:693 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:08:693 : #ack Received response from target: 0x79
+14:50:08:693 : Sending write command and its XOR:
+14:50:08:693 : #byte 0x31 sent successfully to target
+14:50:08:693 : #byte 0xCE sent successfully to target
+14:50:08:694 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:694 : #ack Received response from target: 0x79
+14:50:08:694 : #data sent successfully to target: 0x080083008b
+14:50:08:694 : Wait ends after 1 loop, dataready = 1, delay = 1
+14:50:08:694 : #ack Received response from target: 0x79
+14:50:08:694 : Sending number of bytes to be written - 1:
+14:50:08:695 : #byte 0xFF sent successfully to target
+14:50:08:695 : Sending chunk to be written and its checksum:
+14:50:08:695 : #data sent successfully to target
+14:50:08:728 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:08:728 : #ack Received response from target: 0x79
+14:50:08:728 : Sending write command and its XOR:
+14:50:08:728 : #byte 0x31 sent successfully to target
+14:50:08:728 : #byte 0xCE sent successfully to target
+14:50:08:728 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:728 : #ack Received response from target: 0x79
+14:50:08:728 : #data sent successfully to target: 0x080084008c
+14:50:08:729 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:729 : #ack Received response from target: 0x79
+14:50:08:729 : Sending number of bytes to be written - 1:
+14:50:08:729 : #byte 0xFF sent successfully to target
+14:50:08:729 : Sending chunk to be written and its checksum:
+14:50:08:729 : #data sent successfully to target
+14:50:08:765 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:08:765 : #ack Received response from target: 0x79
+14:50:08:766 : Sending write command and its XOR:
+14:50:08:766 : #byte 0x31 sent successfully to target
+14:50:08:766 : #byte 0xCE sent successfully to target
+14:50:08:766 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:766 : #ack Received response from target: 0x79
+14:50:08:766 : #data sent successfully to target: 0x080085008d
+14:50:08:766 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:766 : #ack Received response from target: 0x79
+14:50:08:766 : Sending number of bytes to be written - 1:
+14:50:08:766 : #byte 0xFF sent successfully to target
+14:50:08:766 : Sending chunk to be written and its checksum:
+14:50:08:766 : #data sent successfully to target
+14:50:08:807 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:08:807 : #ack Received response from target: 0x79
+14:50:08:807 : Sending write command and its XOR:
+14:50:08:808 : #byte 0x31 sent successfully to target
+14:50:08:808 : #byte 0xCE sent successfully to target
+14:50:08:808 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:808 : #ack Received response from target: 0x79
+14:50:08:808 : #data sent successfully to target: 0x080086008e
+14:50:08:808 : Wait ends after 1 loop, dataready = 1, delay = 1
+14:50:08:808 : #ack Received response from target: 0x79
+14:50:08:808 : Sending number of bytes to be written - 1:
+14:50:08:808 : #byte 0xFF sent successfully to target
+14:50:08:808 : Sending chunk to be written and its checksum:
+14:50:08:808 : #data sent successfully to target
+14:50:08:808 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:08:808 : #ack Received response from target: 0x79
+14:50:08:808 : Sending write command and its XOR:
+14:50:08:808 : #byte 0x31 sent successfully to target
+14:50:08:808 : #byte 0xCE sent successfully to target
+14:50:08:808 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:808 : #ack Received response from target: 0x79
+14:50:08:808 : #data sent successfully to target: 0x080087008f
+14:50:08:808 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:808 : #ack Received response from target: 0x79
+14:50:08:808 : Sending number of bytes to be written - 1:
+14:50:08:808 : #byte 0xFF sent successfully to target
+14:50:08:808 : Sending chunk to be written and its checksum:
+14:50:08:808 : #data sent successfully to target
+14:50:08:879 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:08:879 : #ack Received response from target: 0x79
+14:50:08:880 : Sending write command and its XOR:
+14:50:08:880 : #byte 0x31 sent successfully to target
+14:50:08:880 : #byte 0xCE sent successfully to target
+14:50:08:880 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:880 : #ack Received response from target: 0x79
+14:50:08:880 : #data sent successfully to target: 0x0800880080
+14:50:08:880 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:880 : #ack Received response from target: 0x79
+14:50:08:880 : Sending number of bytes to be written - 1:
+14:50:08:880 : #byte 0xFF sent successfully to target
+14:50:08:880 : Sending chunk to be written and its checksum:
+14:50:08:880 : #data sent successfully to target
+14:50:08:880 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:08:880 : #ack Received response from target: 0x79
+14:50:08:880 : Sending write command and its XOR:
+14:50:08:880 : #byte 0x31 sent successfully to target
+14:50:08:880 : #byte 0xCE sent successfully to target
+14:50:08:880 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:880 : #ack Received response from target: 0x79
+14:50:08:881 : #data sent successfully to target: 0x0800890081
+14:50:08:881 : Wait ends after 1 loop, dataready = 1, delay = 1
+14:50:08:881 : #ack Received response from target: 0x79
+14:50:08:881 : Sending number of bytes to be written - 1:
+14:50:08:881 : #byte 0xFF sent successfully to target
+14:50:08:881 : Sending chunk to be written and its checksum:
+14:50:08:881 : #data sent successfully to target
+14:50:08:957 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:08:957 : #ack Received response from target: 0x79
+14:50:08:957 : Sending write command and its XOR:
+14:50:08:957 : #byte 0x31 sent successfully to target
+14:50:08:957 : #byte 0xCE sent successfully to target
+14:50:08:958 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:958 : #ack Received response from target: 0x79
+14:50:08:958 : #data sent successfully to target: 0x08008a0082
+14:50:08:958 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:958 : #ack Received response from target: 0x79
+14:50:08:958 : Sending number of bytes to be written - 1:
+14:50:08:958 : #byte 0xFF sent successfully to target
+14:50:08:958 : Sending chunk to be written and its checksum:
+14:50:08:958 : #data sent successfully to target
+14:50:08:958 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:08:958 : #ack Received response from target: 0x79
+14:50:08:958 : Sending write command and its XOR:
+14:50:08:958 : #byte 0x31 sent successfully to target
+14:50:08:958 : #byte 0xCE sent successfully to target
+14:50:08:958 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:958 : #ack Received response from target: 0x79
+14:50:08:958 : #data sent successfully to target: 0x08008b0083
+14:50:08:958 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:959 : #ack Received response from target: 0x79
+14:50:08:959 : Sending number of bytes to be written - 1:
+14:50:08:959 : #byte 0xFF sent successfully to target
+14:50:08:959 : Sending chunk to be written and its checksum:
+14:50:08:959 : #data sent successfully to target
+14:50:08:959 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:08:959 : #ack Received response from target: 0x79
+14:50:08:959 : Sending write command and its XOR:
+14:50:08:959 : #byte 0x31 sent successfully to target
+14:50:08:959 : #byte 0xCE sent successfully to target
+14:50:08:959 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:959 : #ack Received response from target: 0x79
+14:50:08:959 : #data sent successfully to target: 0x08008c0084
+14:50:08:960 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:08:960 : #ack Received response from target: 0x79
+14:50:08:960 : Sending number of bytes to be written - 1:
+14:50:08:960 : #byte 0xFF sent successfully to target
+14:50:08:960 : Sending chunk to be written and its checksum:
+14:50:08:960 : #data sent successfully to target
+14:50:09:081 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:081 : #ack Received response from target: 0x79
+14:50:09:082 : Sending write command and its XOR:
+14:50:09:082 : #byte 0x31 sent successfully to target
+14:50:09:082 : #byte 0xCE sent successfully to target
+14:50:09:082 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:082 : #ack Received response from target: 0x79
+14:50:09:082 : #data sent successfully to target: 0x08008d0085
+14:50:09:082 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:083 : #ack Received response from target: 0x79
+14:50:09:083 : Sending number of bytes to be written - 1:
+14:50:09:083 : #byte 0xFF sent successfully to target
+14:50:09:083 : Sending chunk to be written and its checksum:
+14:50:09:083 : #data sent successfully to target
+14:50:09:083 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:083 : #ack Received response from target: 0x79
+14:50:09:083 : Sending write command and its XOR:
+14:50:09:083 : #byte 0x31 sent successfully to target
+14:50:09:083 : #byte 0xCE sent successfully to target
+14:50:09:083 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:083 : #ack Received response from target: 0x79
+14:50:09:084 : #data sent successfully to target: 0x08008e0086
+14:50:09:084 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:084 : #ack Received response from target: 0x79
+14:50:09:084 : Sending number of bytes to be written - 1:
+14:50:09:084 : #byte 0xFF sent successfully to target
+14:50:09:084 : Sending chunk to be written and its checksum:
+14:50:09:084 : #data sent successfully to target
+14:50:09:084 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:084 : #ack Received response from target: 0x79
+14:50:09:084 : Sending write command and its XOR:
+14:50:09:084 : #byte 0x31 sent successfully to target
+14:50:09:084 : #byte 0xCE sent successfully to target
+14:50:09:084 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:084 : #ack Received response from target: 0x79
+14:50:09:085 : #data sent successfully to target: 0x08008f0087
+14:50:09:085 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:085 : #ack Received response from target: 0x79
+14:50:09:085 : Sending number of bytes to be written - 1:
+14:50:09:085 : #byte 0xFF sent successfully to target
+14:50:09:085 : Sending chunk to be written and its checksum:
+14:50:09:085 : #data sent successfully to target
+14:50:09:089 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:089 : #ack Received response from target: 0x79
+14:50:09:089 : Sending write command and its XOR:
+14:50:09:089 : #byte 0x31 sent successfully to target
+14:50:09:089 : #byte 0xCE sent successfully to target
+14:50:09:089 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:089 : #ack Received response from target: 0x79
+14:50:09:089 : #data sent successfully to target: 0x0800900098
+14:50:09:090 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:090 : #ack Received response from target: 0x79
+14:50:09:090 : Sending number of bytes to be written - 1:
+14:50:09:090 : #byte 0xFF sent successfully to target
+14:50:09:090 : Sending chunk to be written and its checksum:
+14:50:09:090 : #data sent successfully to target
+14:50:09:275 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:275 : #ack Received response from target: 0x79
+14:50:09:275 : Sending write command and its XOR:
+14:50:09:275 : #byte 0x31 sent successfully to target
+14:50:09:275 : #byte 0xCE sent successfully to target
+14:50:09:275 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:275 : #ack Received response from target: 0x79
+14:50:09:275 : #data sent successfully to target: 0x0800910099
+14:50:09:275 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:275 : #ack Received response from target: 0x79
+14:50:09:275 : Sending number of bytes to be written - 1:
+14:50:09:275 : #byte 0xFF sent successfully to target
+14:50:09:275 : Sending chunk to be written and its checksum:
+14:50:09:275 : #data sent successfully to target
+14:50:09:275 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:09:275 : #ack Received response from target: 0x79
+14:50:09:276 : Sending write command and its XOR:
+14:50:09:276 : #byte 0x31 sent successfully to target
+14:50:09:276 : #byte 0xCE sent successfully to target
+14:50:09:276 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:276 : #ack Received response from target: 0x79
+14:50:09:276 : #data sent successfully to target: 0x080092009a
+14:50:09:276 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:276 : #ack Received response from target: 0x79
+14:50:09:276 : Sending number of bytes to be written - 1:
+14:50:09:276 : #byte 0xFF sent successfully to target
+14:50:09:276 : Sending chunk to be written and its checksum:
+14:50:09:276 : #data sent successfully to target
+14:50:09:276 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:276 : #ack Received response from target: 0x79
+14:50:09:276 : Sending write command and its XOR:
+14:50:09:276 : #byte 0x31 sent successfully to target
+14:50:09:276 : #byte 0xCE sent successfully to target
+14:50:09:276 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:276 : #ack Received response from target: 0x79
+14:50:09:276 : #data sent successfully to target: 0x080093009b
+14:50:09:276 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:276 : #ack Received response from target: 0x79
+14:50:09:276 : Sending number of bytes to be written - 1:
+14:50:09:276 : #byte 0xFF sent successfully to target
+14:50:09:276 : Sending chunk to be written and its checksum:
+14:50:09:276 : #data sent successfully to target
+14:50:09:276 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:09:276 : #ack Received response from target: 0x79
+14:50:09:276 : Sending write command and its XOR:
+14:50:09:276 : #byte 0x31 sent successfully to target
+14:50:09:276 : #byte 0xCE sent successfully to target
+14:50:09:276 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:276 : #ack Received response from target: 0x79
+14:50:09:276 : #data sent successfully to target: 0x080094009c
+14:50:09:276 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:276 : #ack Received response from target: 0x79
+14:50:09:277 : Sending number of bytes to be written - 1:
+14:50:09:277 : #byte 0xFF sent successfully to target
+14:50:09:277 : Sending chunk to be written and its checksum:
+14:50:09:277 : #data sent successfully to target
+14:50:09:277 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:277 : #ack Received response from target: 0x79
+14:50:09:277 : Sending write command and its XOR:
+14:50:09:277 : #byte 0x31 sent successfully to target
+14:50:09:277 : #byte 0xCE sent successfully to target
+14:50:09:277 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:277 : #ack Received response from target: 0x79
+14:50:09:277 : #data sent successfully to target: 0x080095009d
+14:50:09:278 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:278 : #ack Received response from target: 0x79
+14:50:09:278 : Sending number of bytes to be written - 1:
+14:50:09:278 : #byte 0xFF sent successfully to target
+14:50:09:278 : Sending chunk to be written and its checksum:
+14:50:09:278 : #data sent successfully to target
+14:50:09:278 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:278 : #ack Received response from target: 0x79
+14:50:09:278 : Sending write command and its XOR:
+14:50:09:278 : #byte 0x31 sent successfully to target
+14:50:09:278 : #byte 0xCE sent successfully to target
+14:50:09:278 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:278 : #ack Received response from target: 0x79
+14:50:09:278 : #data sent successfully to target: 0x080096009e
+14:50:09:278 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:278 : #ack Received response from target: 0x79
+14:50:09:278 : Sending number of bytes to be written - 1:
+14:50:09:278 : #byte 0xFF sent successfully to target
+14:50:09:278 : Sending chunk to be written and its checksum:
+14:50:09:278 : #data sent successfully to target
+14:50:09:604 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:604 : #ack Received response from target: 0x79
+14:50:09:604 : Sending write command and its XOR:
+14:50:09:604 : #byte 0x31 sent successfully to target
+14:50:09:604 : #byte 0xCE sent successfully to target
+14:50:09:605 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:605 : #ack Received response from target: 0x79
+14:50:09:605 : #data sent successfully to target: 0x080097009f
+14:50:09:605 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:605 : #ack Received response from target: 0x79
+14:50:09:605 : Sending number of bytes to be written - 1:
+14:50:09:605 : #byte 0xFF sent successfully to target
+14:50:09:605 : Sending chunk to be written and its checksum:
+14:50:09:605 : #data sent successfully to target
+14:50:09:612 : Wait ends after 1 loop, dataready = 1, delay = 28
+14:50:09:612 : #ack Received response from target: 0x79
+14:50:09:612 : Sending write command and its XOR:
+14:50:09:612 : #byte 0x31 sent successfully to target
+14:50:09:612 : #byte 0xCE sent successfully to target
+14:50:09:612 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:612 : #ack Received response from target: 0x79
+14:50:09:612 : #data sent successfully to target: 0x0800980090
+14:50:09:612 : Wait ends after 1 loop, dataready = 1, delay = 1
+14:50:09:612 : #ack Received response from target: 0x79
+14:50:09:612 : Sending number of bytes to be written - 1:
+14:50:09:612 : #byte 0x17 sent successfully to target
+14:50:09:613 : Sending chunk to be written and its checksum:
+14:50:09:613 : #data sent successfully to target
+14:50:09:613 : Wait ends after 1 loop, dataready = 1, delay = 3
+14:50:09:613 : #ack Received response from target: 0x79
+14:50:09:613 : Sector[0] downloaded successfully
+14:50:09:613 : File download complete
+14:50:09:631 : Time elapsed during download operation: 00:00:00.827
+14:50:09:631 : RUNNING Program ... 
+14:50:09:631 :   Address:      : 0x08008000
+14:50:09:631 : Sending Start command and its XOR:
+14:50:09:631 : #byte 0x21 sent successfully to target
+14:50:09:631 : #byte 0xDE sent successfully to target
+14:50:09:631 : Wait ends after 1 loop, dataready = 1, delay = 27
+14:50:09:631 : #ack Received response from target: 0x79
+14:50:09:631 : Sending start address and its checksum:
+14:50:09:631 : #data sent successfully to target: 0x0800800088
+14:50:09:631 : Wait ends after 1 loop, dataready = 1, delay = 0
+14:50:09:631 : #ack Received response from target: 0x79
+14:50:09:631 : Start operation achieved successfully
+14:50:09:649 : Sending GetID command and its XOR:
+14:50:09:651 : #byte 0x02 sent successfully to target
+14:50:09:652 : bytesToWrite before send = 1 
+14:50:09:653 : bFlushRet = 1, bytesToWrite after flush() = 1 
+14:50:10:356 : waitForBytesWritten Error : The wait operation timed out.
+14:50:10:371 : #byte 0xFD sent successfully to target
+14:50:12:372 : Wait ends after 2 loop, dataready = 0, delay = 2000
+14:50:12:372 : Timeout error occured while waiting for acknowledgement.
+14:50:12:373 : No response from target received
+14:50:12:373 : Error: GETID command not acknowledged!
+14:50:12:493 : Reemission of GetID command
+14:50:12:493 : Sending GetID command and its XOR:
+14:50:12:499 : #byte 0x02 sent successfully to target
+14:50:12:504 : #byte 0xFD sent successfully to target
+14:50:13:494 : Wait ends after 1 loop, dataready = 0, delay = 1000
+14:50:13:494 : Timeout error occured while waiting for acknowledgement.
+14:50:13:495 : No response from target received
+14:50:13:495 : Error: GETID command not acknowledged!
+14:50:13:615 : Reemission of GetID command
+14:50:13:615 : Sending GetID command and its XOR:
+14:50:13:615 : #byte 0x02 sent successfully to target
+14:50:13:623 : #byte 0xFD sent successfully to target
+14:50:14:616 : Wait ends after 1 loop, dataready = 0, delay = 1000
+14:50:14:616 : Timeout error occured while waiting for acknowledgement.
+14:50:14:616 : No response from target received
+14:50:14:616 : Error: GETID command not acknowledged!
+14:50:14:737 : Sending GetID command and its XOR:
+14:50:14:737 : #byte 0x02 sent successfully to target
+14:50:14:744 : #byte 0xFD sent successfully to target
+14:50:15:738 : Wait ends after 1 loop, dataready = 0, delay = 1000
+14:50:15:738 : Timeout error occured while waiting for acknowledgement.
+14:50:15:738 : No response from target received
+14:50:15:738 : Error: GETID command not acknowledged!
+14:50:15:858 : Reemission of GetID command
+14:50:15:858 : Sending GetID command and its XOR:
+14:50:15:859 : #byte 0x02 sent successfully to target
+14:50:15:870 : #byte 0xFD sent successfully to target
+14:50:16:859 : Wait ends after 1 loop, dataready = 0, delay = 1000
+14:50:16:859 : Timeout error occured while waiting for acknowledgement.
+14:50:16:859 : No response from target received
+14:50:16:860 : Error: GETID command not acknowledged!
+14:50:16:979 : Reemission of GetID command
+14:50:16:979 : Sending GetID command and its XOR:
+14:50:16:979 : #byte 0x02 sent successfully to target
+14:50:16:986 : #byte 0xFD sent successfully to target
+14:50:18:980 : Wait ends after 2 loop, dataready = 0, delay = 2000
+14:50:18:981 : Timeout error occured while waiting for acknowledgement.
+14:50:18:981 : No response from target received
+14:50:18:981 : Error: GETID command not acknowledged!

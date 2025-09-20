@@ -1,0 +1,6 @@
+C:/Users/MODUSAN/STM32CubeIDE/workspace_1.19.0/OpenBootloader/Middlewares/ST/OpenBootloader/Core/openbl_core.c:44:6:OPENBL_Init	16	static
+C:/Users/MODUSAN/STM32CubeIDE/workspace_1.19.0/OpenBootloader/Middlewares/ST/OpenBootloader/Core/openbl_core.c:61:6:OPENBL_DeInit	16	static
+C:/Users/MODUSAN/STM32CubeIDE/workspace_1.19.0/OpenBootloader/Middlewares/ST/OpenBootloader/Core/openbl_core.c:78:13:OPENBL_RegisterInterface	24	static
+C:/Users/MODUSAN/STM32CubeIDE/workspace_1.19.0/OpenBootloader/Middlewares/ST/OpenBootloader/Core/openbl_core.c:101:10:OPENBL_InterfaceDetection	16	static
+C:/Users/MODUSAN/STM32CubeIDE/workspace_1.19.0/OpenBootloader/Middlewares/ST/OpenBootloader/Core/openbl_core.c:127:6:OPENBL_CommandProcess	24	static
+C:/Users/MODUSAN/STM32CubeIDE/workspace_1.19.0/OpenBootloader/Middlewares/ST/OpenBootloader/Core/openbl_core.c:274:17:Calculate_Application_CRC	32	static
